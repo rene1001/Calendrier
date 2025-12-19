@@ -1,0 +1,18 @@
+﻿{
+   "short_name": "Calendrier",
+   "name": "Calendrier Annuel",
+   "description": "Calendrier annuel avec horloge et navigation entre annees",
+   "start_url": ".",
+   "display": "standalone",
+   "background_color": "#f5f5f5",
+   "theme_color": "#667eea",
+   "orientation": "portrait",
+   "scope": ".",
+   "icons": [
+     {
+       "src": "favicon.ico",
+       "sizes": "64x64 32x32 24x24 16x16",
+       "type": "image/x-icon"
+     }
+   ]
+ }
